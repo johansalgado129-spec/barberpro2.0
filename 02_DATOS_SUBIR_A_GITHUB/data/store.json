@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "staff": [
+    {
+      "id": "2e9fe863-eb1f-4577-92e1-a21a2b1f1f87",
+      "email": "propietario@barberpro.local",
+      "full_name": "Propietario",
+      "role": "admin",
+      "active": true,
+      "password_salt": "c0ae6a40f067f411e1a0fd64c579abb3",
+      "password_hash": "77326b333738ba257a39490e92f96d9ce1c72c7ad4e9aab1ed2817b9200230a5"
+    }
+  ],
+  "barbers": [],
+  "services": [],
+  "work_days": [],
+  "blocked_hours": [],
+  "bookings": [],
+  "barber_invites": []
+}
